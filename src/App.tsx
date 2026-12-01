@@ -11,6 +11,7 @@ import { ChroniclePage } from './components/pages/ChroniclePage';
 import { TelemetryPage } from './components/pages/TelemetryPage';
 import { ManifestoPage } from './components/pages/ManifestoPage';
 import { useGalaxyStore } from './store/useGalaxyStore';
+import { synth } from './lib/sound';
 import type { AppRoute } from './types';
 
 export default function App() {
@@ -42,6 +43,29 @@ export default function App() {
     media.addEventListener('change', onChange);
     return () => media.removeEventListener('change', onChange);
   }, [setReducedMotion]);
+
+  useEffect(() => {
+    let lastHover: Element | null = null;
+    const onOver = (e: PointerEvent) => {
+      const btn = (e.target as HTMLElement | null)?.closest?.('.btn, .nav-pill, .chip');
+      if (btn && btn !== lastHover) {
+        lastHover = btn;
+        synth.hover(2);
+      } else if (!btn) {
+        lastHover = null;
+      }
+    };
+    const onDown = (e: PointerEvent) => {
+      const btn = (e.target as HTMLElement | null)?.closest?.('.btn, .nav-pill, .chip');
+      if (btn) synth.click();
+    };
+    window.addEventListener('pointerover', onOver, { passive: true });
+    window.addEventListener('pointerdown', onDown, { passive: true });
+    return () => {
+      window.removeEventListener('pointerover', onOver);
+      window.removeEventListener('pointerdown', onDown);
+    };
+  }, []);
 
   return (
     <div className="app-shell">
