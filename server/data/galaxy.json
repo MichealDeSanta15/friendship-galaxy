@@ -1,0 +1,352 @@
+{
+  "groups": [
+    {
+      "id": "g-school",
+      "name": "School",
+      "color": "#8FD3FF",
+      "constellationName": "The Origin",
+      "createdAt": 1796110030132
+    },
+    {
+      "id": "g-college",
+      "name": "College",
+      "color": "#B7A6FF",
+      "constellationName": "The Ascent",
+      "createdAt": 1796110030132
+    },
+    {
+      "id": "g-hometown",
+      "name": "Hometown",
+      "color": "#7CF4C6",
+      "constellationName": "The Hearth",
+      "createdAt": 1796110030132
+    },
+    {
+      "id": "g-work",
+      "name": "Work",
+      "color": "#FFD38D",
+      "constellationName": "The Forge",
+      "createdAt": 1796110030132
+    }
+  ],
+  "people": [
+    {
+      "id": "p-1",
+      "name": "Aanya",
+      "groupId": "g-school",
+      "note": "The one who makes ordinary days feel cinematic.",
+      "closeness": 2,
+      "metAt": "2018",
+      "createdAt": 1796110030132,
+      "x": -16.386984061822297,
+      "y": 9.316175337496679,
+      "z": -3.4325567689724266
+    },
+    {
+      "id": "p-2",
+      "name": "Rohan",
+      "groupId": "g-college",
+      "note": "Always shows up with the right song at the right time.",
+      "closeness": 3,
+      "metAt": "2020",
+      "createdAt": 1796110029132,
+      "x": 13.82500157756731,
+      "y": 7.656678284291411,
+      "z": -9.859617836028338
+    },
+    {
+      "id": "p-3",
+      "name": "Maya",
+      "groupId": "g-hometown",
+      "note": "Met by chance, stayed by choice.",
+      "closeness": 4,
+      "metAt": "2022",
+      "createdAt": 1796110028132,
+      "x": -8.023417311348021,
+      "y": -2.946052206604509,
+      "z": 10.176930870208889
+    },
+    {
+      "id": "p-4",
+      "name": "Kabir",
+      "groupId": "g-work",
+      "note": "Can turn a five-minute chat into a core memory.",
+      "closeness": 5,
+      "metAt": "2024",
+      "createdAt": 1796110027132,
+      "x": 15.529270454868675,
+      "y": -0.1401671636733221,
+      "z": 12.459432062599808
+    },
+    {
+      "id": "p-5",
+      "name": "Isha",
+      "groupId": "g-school",
+      "note": "Brings calm chaos and good energy.",
+      "closeness": 2,
+      "metAt": "2018",
+      "createdAt": 1796110026132,
+      "x": -22.662797481535478,
+      "y": 8.781382348720216,
+      "z": -1.3559037161210088
+    },
+    {
+      "id": "p-6",
+      "name": "Arjun",
+      "groupId": "g-college",
+      "note": "A reminder that some people feel like home.",
+      "closeness": 3,
+      "metAt": "2020",
+      "createdAt": 1796110025132,
+      "x": 7.41868822691853,
+      "y": 5.703740376853384,
+      "z": -8.983049952928779
+    },
+    {
+      "id": "p-7",
+      "name": "Zara",
+      "groupId": "g-hometown",
+      "note": "The one who makes ordinary days feel cinematic.",
+      "closeness": 4,
+      "metAt": "2022",
+      "createdAt": 1796110024132,
+      "x": -14.418474518533326,
+      "y": -4.42922095646034,
+      "z": 11.821371926633528
+    },
+    {
+      "id": "p-8",
+      "name": "Dev",
+      "groupId": "g-work",
+      "note": "Always shows up with the right song at the right time.",
+      "closeness": 5,
+      "metAt": "2024",
+      "createdAt": 1796110023132,
+      "x": 12.208045811318913,
+      "y": -3.4446382807346527,
+      "z": 13.115133349300635
+    },
+    {
+      "id": "p-9",
+      "name": "Nia",
+      "groupId": "g-school",
+      "note": "Met by chance, stayed by choice.",
+      "closeness": 2,
+      "metAt": "2018",
+      "createdAt": 1796110022132,
+      "x": -15.382432851851672,
+      "y": 5.198941703378223,
+      "z": -8.497004634075973
+    },
+    {
+      "id": "p-10",
+      "name": "Vihaan",
+      "groupId": "g-college",
+      "note": "Can turn a five-minute chat into a core memory.",
+      "closeness": 3,
+      "metAt": "2020",
+      "createdAt": 1796110021132,
+      "x": 20.47526753086946,
+      "y": 3.2844663212413434,
+      "z": -15.996405662565182
+    },
+    {
+      "id": "p-11",
+      "name": "Sana",
+      "groupId": "g-hometown",
+      "note": "Brings calm chaos and good energy.",
+      "closeness": 4,
+      "metAt": "2022",
+      "createdAt": 1796110020132,
+      "x": -7.496404871643194,
+      "y": -7.914624662739224,
+      "z": 5.229864369385572
+    },
+    {
+      "id": "p-12",
+      "name": "Reyansh",
+      "groupId": "g-work",
+      "note": "A reminder that some people feel like home.",
+      "closeness": 5,
+      "metAt": "2024",
+      "createdAt": 1796110019132,
+      "x": 19.790325859765947,
+      "y": -3.226122428751551,
+      "z": 3.6149409525466702
+    },
+    {
+      "id": "p-13",
+      "name": "Lila",
+      "groupId": "g-school",
+      "note": "The one who makes ordinary days feel cinematic.",
+      "closeness": 2,
+      "metAt": "2018",
+      "createdAt": 1796110018132,
+      "x": -14.848432591796193,
+      "y": 3.9564046746853276,
+      "z": 1.6055820324568812
+    },
+    {
+      "id": "p-14",
+      "name": "Omar",
+      "groupId": "g-college",
+      "note": "Always shows up with the right song at the right time.",
+      "closeness": 3,
+      "metAt": "2020",
+      "createdAt": 1796110017132,
+      "x": 17.250626060697513,
+      "y": 1.0221801302430686,
+      "z": -4.991179432135904
+    },
+    {
+      "id": "p-15",
+      "name": "Meera",
+      "groupId": "g-hometown",
+      "note": "Met by chance, stayed by choice.",
+      "closeness": 4,
+      "metAt": "2022",
+      "createdAt": 1796110016132,
+      "x": -4.670101730182356,
+      "y": -8.874307292021111,
+      "z": 16.502900933224257
+    },
+    {
+      "id": "p-16",
+      "name": "Noah",
+      "groupId": "g-work",
+      "note": "Can turn a five-minute chat into a core memory.",
+      "closeness": 5,
+      "metAt": "2024",
+      "createdAt": 1796110015132,
+      "x": 20.2887133851922,
+      "y": -5.843005571148824,
+      "z": 18.02574212292226
+    },
+    {
+      "id": "p-17",
+      "name": "Tara",
+      "groupId": "g-school",
+      "note": "Brings calm chaos and good energy.",
+      "closeness": 2,
+      "metAt": "2018",
+      "createdAt": 1796110014132,
+      "x": -22.40463881282715,
+      "y": 2.0905639623291785,
+      "z": -5.651529440326445
+    },
+    {
+      "id": "p-18",
+      "name": "Aarav",
+      "groupId": "g-college",
+      "note": "A reminder that some people feel like home.",
+      "closeness": 3,
+      "metAt": "2020",
+      "createdAt": 1796110013132,
+      "x": 9.285844242120744,
+      "y": -0.9746756576246124,
+      "z": -14.12875855399788
+    },
+    {
+      "id": "p-19",
+      "name": "Sienna",
+      "groupId": "g-hometown",
+      "note": "The one who makes ordinary days feel cinematic.",
+      "closeness": 4,
+      "metAt": "2022",
+      "createdAt": 1796110012132,
+      "x": -12.403363757071542,
+      "y": -11.148056976455264,
+      "z": 4.680203989720553
+    },
+    {
+      "id": "p-20",
+      "name": "Leo",
+      "groupId": "g-work",
+      "note": "Always shows up with the right song at the right time.",
+      "closeness": 5,
+      "metAt": "2024",
+      "createdAt": 1796110011132,
+      "x": 8.514049248437306,
+      "y": -8.128175756214187,
+      "z": 9.782973287158795
+    },
+    {
+      "id": "p-21",
+      "name": "Priya",
+      "groupId": "g-school",
+      "note": "Met by chance, stayed by choice.",
+      "closeness": 2,
+      "metAt": "2018",
+      "createdAt": 1796110010132,
+      "x": -15.507604596391321,
+      "y": 0.9287126450741199,
+      "z": -3.5562506374903022
+    },
+    {
+      "id": "p-22",
+      "name": "Eli",
+      "groupId": "g-college",
+      "note": "Can turn a five-minute chat into a core memory.",
+      "closeness": 3,
+      "metAt": "2020",
+      "createdAt": 1796110009132,
+      "x": 14.433594203460961,
+      "y": -1.817807749734493,
+      "z": -10.497886785119771
+    },
+    {
+      "id": "p-23",
+      "name": "Anika",
+      "groupId": "g-hometown",
+      "note": "Brings calm chaos and good energy.",
+      "closeness": 4,
+      "metAt": "2022",
+      "createdAt": 1796110008132,
+      "x": -7.514743855874985,
+      "y": -12.939499996055385,
+      "z": 9.418564499542118
+    },
+    {
+      "id": "p-24",
+      "name": "Sam",
+      "groupId": "g-work",
+      "note": "A reminder that some people feel like home.",
+      "closeness": 5,
+      "metAt": "2024",
+      "createdAt": 1796110007132,
+      "x": 15.644508394878358,
+      "y": -10.426741529814898,
+      "z": 11.480471665598452
+    }
+  ],
+  "moments": [
+    {
+      "id": "m-8690836y9cp3",
+      "text": "sex",
+      "personId": "p-1",
+      "groupId": "g-school",
+      "createdAt": 1796111242887
+    },
+    {
+      "id": "m-seed-1",
+      "text": "Late-night rooftop playlist under clear skies.",
+      "groupId": "g-college",
+      "personId": "p-2",
+      "createdAt": 1796106430132
+    },
+    {
+      "id": "m-seed-2",
+      "text": "First coffee after months apart — picked up mid-sentence.",
+      "groupId": "g-school",
+      "personId": "p-1",
+      "createdAt": 1796102830132
+    },
+    {
+      "id": "m-seed-3",
+      "text": "Shipped the prototype at 3:14 AM with zero sleep.",
+      "groupId": "g-work",
+      "personId": "p-4",
+      "createdAt": 1796095630132
+    }
+  ]
+}
